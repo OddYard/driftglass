@@ -1,0 +1,14 @@
+{
+  "name": "driftglass",
+  "version": "0.2.0",
+  "description": "An instrument for distributional authorship — survey, map, sign, and regression-test generative art systems.",
+  "type": "module",
+  "bin": { "driftglass": "./driftglass.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["generative-art", "regression-testing", "perceptual", "creative-coding", "ci"],
+  "repository": { "type": "git", "url": "git+https://github.com/OddYard/driftglass.git" },
+  "homepage": "https://github.com/OddYard/driftglass#readme",
+  "bugs": { "url": "https://github.com/OddYard/driftglass/issues" },
+  "author": "Brad Grace (OddYard)",
+  "license": "MIT"
+}
